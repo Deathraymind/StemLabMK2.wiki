@@ -31,3 +31,5 @@ The STEMlab Network Mk2 is designed to optimize the functionality and reliabilit
 Both networks, `Stemlab.lan` and `Cyber.lan`, are connected to a shared switch which is also linked to the Starlink internet service. This setup ensures that both networks have reliable internet access while maintaining their operational independence.
 
 ---
+
+![](https://app.diagrams.net/?src=about#HDeathraymind%2FStemLabMK2%2Fmain%2Fnetworking%2FUntitled%20Diagram.drawio.svg)
