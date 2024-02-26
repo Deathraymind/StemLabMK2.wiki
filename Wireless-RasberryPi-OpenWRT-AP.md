@@ -59,3 +59,4 @@
 2) Go to "config zone" with option name "wan"
 3) Configure "option input" to "ACCEPT"
 4) Exit and save with: ctrl+c and :wq
+5) Reboot device: "reboot"
