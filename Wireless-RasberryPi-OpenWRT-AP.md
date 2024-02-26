@@ -34,15 +34,15 @@ _*This makes a backup of the default firewall configs_
 3) Do it again with network & wireless: "cp network network.bk" and "cp wireless wireless.bk"
 4) Configure the network file: "vi network"
 5) Configure lan interface:
-"
-config interface 'lan'
-	option device 'br-lan'
-	option proto 'static'
-	option ipaddr '192.168.84.1'
-	option netmask '255.255.255.0'
-	option ip6assign '60'
-	option force_link '1'
-"
+`"`
+`config interface 'lan'`
+	`option device 'br-lan'`
+	`option proto 'static'`
+	`option ipaddr '192.168.84.1'`
+	`option netmask '255.255.255.0'`
+	`option ip6assign '60'`
+	`option force_link '1'`
+`"`
 *The ipaddr field can be any private ip address
 
 6) Create wwan interface:
