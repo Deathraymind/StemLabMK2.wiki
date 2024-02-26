@@ -24,8 +24,8 @@
 # SSHing:
 1) Use an Ethernet cable to connect your device to the RaspberryPi
 2) Configure your Ethernet adapter to have a static address of "192.168.1.10" ~ If on Windows, this can be done through the Control Panel
-3) Open up your terminal and SSH into the RaspberryPi ~ On Windows it is: "ssh root@192.168.1.1"
-_*If ssh didn't not work, then ensure that you have installed it. Else install PuTTY_
+3) Open up your terminal and SSH into the RaspberryPi ~ On Windows: "ssh root@192.168.1.1"
+_*If ssh did not work, then ensure that you have installed it. Else install PuTTY_
 
 # Configurations:
 1) Type: "cd /etc/config"
