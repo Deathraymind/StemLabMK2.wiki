@@ -25,12 +25,12 @@
 1) Use an Ethernet cable to connect your device to the RaspberryPi
 2) Configure your Ethernet adapter to have a static address of "192.168.1.10" ~ If on Windows, this can be done through the Control Panel
 3) Open up your terminal and SSH into the RaspberryPi ~ On Windows: "ssh root@192.168.1.1"
-_*If ssh did not work, then ensure that you have installed it. Else install PuTTY_
+  _*If ssh did not work, then ensure that you have installed it. Else install PuTTY_
 
 # Configurations:
 1) Type: "cd /etc/config"
 2) Afterwards type: "cp firewall firewall.bk"
-_*This makes a backup of the default firewall configs_
+  _*This makes a backup of the default firewall configs_
 3) Do it again with network & wireless: "cp network network.bk" and "cp wireless wireless.bk"
 4) Configure the network file: "vi network"
 5) Configure lan interface:
@@ -43,7 +43,7 @@ _*This makes a backup of the default firewall configs_
 	`option ip6assign '60'`
 	`option force_link '1'`
 `"`
-*The ipaddr field can be any private ip address
+  _*The ipaddr field can be any private ip address_
 
 6) Create wwan interface:
 > "
