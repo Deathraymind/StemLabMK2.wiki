@@ -20,3 +20,36 @@
 10)Finally, select "Write"
 11) Once downloading is completed, remove microSD reader and mircoSDD card
 12) Insert SD card into RaspberryPi and power it on
+
+# SSHing:
+1) Use an Ethernet cable to connect your device to the RaspberryPi
+2) Configure your Ethernet adapter to have a static address of "192.168.1.10" ~ If on Windows, this can be done through the Control Panel
+3) Open up your terminal and SSH into the RaspberryPi ~ On Windows it is: "ssh root@192.168.1.1"
+*If ssh didn't not work, then ensure that you have installed it. Else install PuTTY
+
+# Configurations:
+1) Type: "cd /etc/config"
+2) Afterwards type: "cp firewall firewall.bk"
+* This makes a backup of the default firewall configs
+3) Do it again with network & wireless: "cp network network.bk" and "cp wireless wireless.bk"
+4) Configure the network file: "vi network"
+5) Configure lan interface:
+"
+config interface 'lan'
+	option device 'br-lan'
+	option proto 'static'
+	option ipaddr '192.168.84.1'
+	option netmask '255.255.255.0'
+	option ip6assign '60'
+	option force_link '1'
+"
+*The ipaddr field can be any private ip address
+
+6) Create wwan interface:
+"
+config interface 'wwan'
+	option proto 'dhcp'
+	option peerdns '0'
+	option dns '8.8.8.8'
+"
+7)Exit and save with: ctrl+c and :wq
