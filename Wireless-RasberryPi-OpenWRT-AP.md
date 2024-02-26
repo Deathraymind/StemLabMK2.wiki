@@ -52,4 +52,4 @@ config interface 'wwan'
 	option peerdns '0'
 	option dns '8.8.8.8'
 "
-7)Exit and save with: ctrl+c and :wq
+7) Exit and save with: "ctrl+c" and "**:wq**"
