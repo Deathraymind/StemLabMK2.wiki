@@ -17,7 +17,7 @@
 7) Next click on "Choose OS"
 8) Select "Use Custom" and select the OpenWRT image you recently installed
 9) Afterwards select "Choose Storage" and select your microSD card
-10)Finally, select "Write"
+10) Finally, select "Write"
 11) Once downloading is completed, remove microSD reader and mircoSDD card
 12) Insert SD card into RaspberryPi and power it on
 
@@ -46,10 +46,16 @@ config interface 'lan'
 *The ipaddr field can be any private ip address
 
 6) Create wwan interface:
-"
-config interface 'wwan'
-	option proto 'dhcp'
-	option peerdns '0'
-	option dns '8.8.8.8'
-"
+> "
+> config interface 'wwan'
+> 	option proto 'dhcp'
+> 	option peerdns '0'
+> 	option dns '8.8.8.8'
+> "
 7) Exit and save with: "ctrl+c" and "**:wq**"
+
+# Firewall Configurations:
+1) Type: "vi firewall"
+2) Go to "config zone" with option name "wan"
+3) Configure "option input" to "ACCEPT"
+4) Exit and save with: ctrl+c and :wq
