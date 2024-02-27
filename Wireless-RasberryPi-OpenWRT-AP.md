@@ -25,12 +25,14 @@
 1) Use an Ethernet cable to connect your device to the RaspberryPi
 2) Configure your Ethernet adapter to have a static address of "192.168.1.10" ~ If on Windows, this can be done through the Control Panel
 3) Open up your terminal and SSH into the RaspberryPi ~ On Windows: "ssh root@192.168.1.1"
-  _*If ssh did not work, then ensure that you have installed it. Else install PuTTY_
+  
+_*If ssh did not work, then ensure that you have installed it. Else install PuTTY_
 
 # Configurations:
 1) Type: "cd /etc/config"
 2) Afterwards type: "cp firewall firewall.bk"
-  _*This makes a backup of the default firewall configs_
+  
+_*This makes a backup of the default firewall configs_
 3) Do it again with network & wireless: "cp network network.bk" and "cp wireless wireless.bk"
 4) Configure the network file: "vi network"
 5) Configure lan interface:
@@ -43,7 +45,8 @@
 	`option ip6assign '60'`
 	`option force_link '1'`
 `"`
-  _*The ipaddr field can be any private ip address_
+  
+_*The ipaddr field can be any private ip address_
 
 6) Create wwan interface:
 > "
@@ -72,6 +75,7 @@
 7) Exit and save with: ctrl+c and :wq
 8) Type "uci commit wireless"
 9) Lastly, type "wifi"
+
 _* If you configure it properly nothing should pop up when "wifi" is entered_
 
 # Internet Configuration Through the GUI:
@@ -87,12 +91,14 @@ _* If you configure it properly nothing should pop up when "wifi" is entered_
 # USB to Wireless Adapter Configuration:
 1) SSH into your RaspberryPi
 2) Type "opkg update"
+
 _* If the command fail then type "reboot" and SSH again into the device_
 3) Next copy and paste this command: "opkg install kmod-rt2800-lib kmod-rt2800-usb kmod-rt2x00-lib kmod-rt2x00-usb kmod-usb-core kmod-usb-uhci kmod-usb-ohci kmod-usb2 usbutils openvpn-openssl luci-app-openvpn nano"
 4) Insert your USB to Wireless Adapter into your RaspberryPi
 5) Type: "usbls" to confirm that your RaspberryPi can see your wireless adapter
 6)Type: "ifconfig wlan1 up"
-## * If using a Linksys WUSB6300 use: "opkg install kmod-rtl8812au-ct"
+
+_* If using a Linksys WUSB6300 use: "opkg install kmod-rtl8812au-ct"_
 
 # Wireless LAN GUI Configurations:
 1) Login into OpenWRT through your browser
