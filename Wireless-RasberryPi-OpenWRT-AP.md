@@ -93,6 +93,7 @@ _* If you configure it properly nothing should pop up when "wifi" is entered_
 2) Type "opkg update"
 
 _* If the command fail then type "reboot" and SSH again into the device_
+
 3) Next copy and paste this command: "opkg install kmod-rt2800-lib kmod-rt2800-usb kmod-rt2x00-lib kmod-rt2x00-usb kmod-usb-core kmod-usb-uhci kmod-usb-ohci kmod-usb2 usbutils openvpn-openssl luci-app-openvpn nano"
 4) Insert your USB to Wireless Adapter into your RaspberryPi
 5) Type: "usbls" to confirm that your RaspberryPi can see your wireless adapter
