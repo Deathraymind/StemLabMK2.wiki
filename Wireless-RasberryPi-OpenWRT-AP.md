@@ -60,3 +60,44 @@
 3) Configure "option input" to "ACCEPT"
 4) Exit and save with: ctrl+c and :wq
 5) Reboot device: "reboot"
+6) Lastly, set your Ethernet adapter to automatically be assign an IP address (DHCP)
+
+# Wireless Configurations:
+1) SSH into your RaspberryPi
+2) Configure wireless with "vi /etc/config/wireless"
+3) Set "channel" to '7'
+4) Set "band" to '5g'
+5) Insert "option short_gi_40	'0'" at the end of "config wifi-device 'radio0'"
+6) Finally set "option disable" to '0'
+7) Exit and save with: ctrl+c and :wq
+8) Type "uci commit wireless"
+9) Lastly, type "wifi"
+_* If you configure it properly nothing should pop up when "wifi" is entered_
+
+# Internet Configuration Through the GUI:
+1) Open up your browser and type the IP address of your RaspberryPi
+2) Login into OpenWRT
+3) Click on "Network" and then "Wireless"
+4) Next click on "Scan"
+5) Select the network you wish to recieve your internet connection from
+6) Then check the box that says "Replace wireless configurations" and enter the password of the network you're joining
+7) Scroll to the bottom of the screen and click "Save"
+8) Lastly, click "Save and Apply"
+
+# USB to Wireless Adapter Configuration:
+1) SSH into your RaspberryPi
+2) Type "opkg update"
+_* If the command fail then type "reboot" and SSH again into the device_
+3) Next copy and paste this command: "opkg install kmod-rt2800-lib kmod-rt2800-usb kmod-rt2x00-lib kmod-rt2x00-usb kmod-usb-core kmod-usb-uhci kmod-usb-ohci kmod-usb2 usbutils openvpn-openssl luci-app-openvpn nano"
+4) Insert your USB to Wireless Adapter into your RaspberryPi
+5) Type: "usbls" to confirm that your RaspberryPi can see your wireless adapter
+6)Type: "ifconfig wlan1 up"
+## * If using a Linksys WUSB6300 use: "opkg install kmod-rtl8812au-ct"
+
+# Wireless LAN GUI Configurations:
+1) Login into OpenWRT through your browser
+2) Go to "Network" then "Wireless"
+3) You should see that a new radio device was added and SSID
+4) Configure SSID and password
+5) Select enable
+6) Save and Apply
