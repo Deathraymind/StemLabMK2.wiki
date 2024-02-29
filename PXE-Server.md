@@ -1,9 +1,8 @@
-```markdown
 # Installation Guide for FOG Server on Ubuntu Server
 
 This guide will walk you through the installation process of setting up a FOG Server on an Ubuntu Server. FOG is an open-source cloning/imaging solution used for managing and deploying computer systems. Follow these steps carefully to ensure a successful installation.
 
-## Before you begin:
+## Before You Begin:
 
 - Ensure that you have a fresh Ubuntu Server installation.
 - Take a snapshot or backup of your virtual machine to ensure you can revert in case of issues.
@@ -56,6 +55,7 @@ Now, you are ready to install the FOG Server.
 ```
 
 Follow the prompts carefully:
+
 - Choose Installation Type: Choose 'N' for Normal installation.
 - Enter IP Address: Use the IP address you set earlier.
 - Change Network Interface: Choose 'N' to keep the default network interface.
@@ -79,10 +79,10 @@ http://your_server_ip/fog/management/
 ```
 
 Use the default credentials:
+
 - Username: fog
 - Password: password
-
-*KEEP DEFAULT TO MAKE IT EASY FOR FUTURE USERS*
+  **KEEP DEFAULT TO MAKE IT EASY FOR FUTURE USERS**
 
 Follow any prompts to update the database.
 
@@ -106,4 +106,3 @@ To set up the PXE boot file, follow these steps:
 - Enter the IP address of our FOG server
 - Insert the "snponly.efi" file into the default BIOS file name.
 - Save the settings, and you're all set. You should now be able to boot into the network interface and access the FOG boot file via Ethernet.
-```
