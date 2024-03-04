@@ -14,7 +14,7 @@ This documentation provides step-by-step instructions for configuring trunked an
 - **Tagged**: Refers to trunked ports. Traffic on these ports is encapsulated with VLAN tags.
 - **VLAN 10**: Represents a virtual interface configured for VLAN 10.
 
-***2. Configuration on Trunk Switch (Top Switch)**
+### **2. Configuration on Trunk Switch (Top Switch)**
 
 **Red Ports (Multi-VLAN Ports for Switches and Routers)**:
 
@@ -46,7 +46,7 @@ exit
 write mem
 ```
 
-***3. Configuration on Cyber Switch (Bottom Brocade Switch)**
+### **3. Configuration on Cyber Switch (Bottom Brocade Switch)**
 
 **Red Ports**:
 
