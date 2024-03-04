@@ -73,7 +73,7 @@ exit
 write mem
 ```
 
-**4. Additional Terminology and Tips**
+**4. Additional Terminology and Tips for brocade**
 
 - **Inline Power**: Enables Power over Ethernet (POE) on the specified ports.
 - **Dual-Mode 1**: Sets the native VLANs on ports to VLAN 1 or the basic LAN configuration.
@@ -84,4 +84,19 @@ write mem
   show interfaces brief
   ```
 
-This documentation provides a detailed guide for configuring trunked and access ports on Cisco and Brocade switches. Commands should be executed in the specified order for proper configuration. Always verify configurations and ensure compatibility with your network infrastructure.
+### Cisco
+```
+show ip interfaces brief
+
+enable
+configure terminal
+interface gigabitethernet0/0
+switchport trunk encapsulation dot1q
+switchport mode trunk
+no shutdown
+```
+
+Blahblah blah add ur stuff above josh follow the format above and follow the red blue port color coding
+
+
+
