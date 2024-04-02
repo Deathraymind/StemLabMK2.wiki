@@ -13,6 +13,7 @@ During the upgrade process of the operating system (OS) for Aruba Instant Access
   ```
   upgrade os 0 172.16.1.13:/ArubaInstant_Taurus_6.5.4.15_73677
   ```
+- Replace 172.16.13 with the ip address of youre tftp server. 
 ### This takes a long time..
 
   ```
