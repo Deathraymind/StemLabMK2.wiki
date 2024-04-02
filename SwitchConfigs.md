@@ -129,7 +129,6 @@ exit
 exit
 wr mem
 ```
-Blahblah blah add ur stuff above josh follow the format above and follow the red blue port color coding
 
 
 
