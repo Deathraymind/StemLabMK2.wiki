@@ -129,6 +129,11 @@ exit
 exit
 wr mem
 ```
+**Side Note**: The "switchport trunk encapsulation dot1q" command may not be needed, though if this error message shows:
+```
+Command rejected: an interface whose trunk encapsulation is "auto" can not be configure
+```
+then type in the command.
 
 
 
