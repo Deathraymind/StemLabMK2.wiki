@@ -90,9 +90,12 @@ show ip interfaces brief
 
 enable
 configure terminal
-interface gigabitethernet0/0
+interface gigabitethernet1/0/23
 switchport trunk encapsulation dot1q
-switchport mode trunk
+switchport mode trunk 
+switchport trunk allowed vlan none
+switchport trunk allowed vlan add 1
+switchport trunk allowed vlan add 10
 no shutdown
 ```
 
