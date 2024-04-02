@@ -94,14 +94,21 @@ configure terminal
 vlan 10
 name Cyber
 exit
+exit
+wr mem
 ```
 
-**Blue Ports C(onfiguring Untagged/Access Interface for VLAN 10)**:
+**Blue Ports (Configuring Untagged/Access Interface for VLAN 10)**:
 
 ```
 enable
 configure terminal
-
+interface range g1/0/1 - g1/0/22
+switchport mode access
+switchport access vlan 10
+exit
+exit
+wr mem
 ```
 
 **Red Port (Configuring Tagged/Trunk Interface)**:
@@ -118,6 +125,9 @@ switchport trunk allowed vlan none
 switchport trunk allowed vlan add 1
 switchport trunk allowed vlan add 10
 no shutdown
+exit
+exit
+wr mem
 ```
 Blahblah blah add ur stuff above josh follow the format above and follow the red blue port color coding
 
