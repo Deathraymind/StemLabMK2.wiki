@@ -18,7 +18,7 @@ The lab is segmented into two distinct local networks, each with its own pfSense
 - **Characteristics**: Features a basic setup with limited servers, tailored for general lab activities.
 
 ### Cyber.lan Network
-- **DHCP Server**: Operated within the Proxmox hypervisor environment.
+- **DHCP Server**: Is a VLAN on pfsense.
 - **Address Range**: 172.16.x.x/16.
 - **Wireless SSID**: `sillynet`.
 - **Core Objective**: Serves as an experimental sandbox for students, enabling them to undertake projects without impacting other lab sections.
