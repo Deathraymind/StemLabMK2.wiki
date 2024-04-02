@@ -20,7 +20,7 @@ The lab is segmented into two distinct local networks, each with its own pfSense
 ### Cyber.lan Network
 - **DHCP Server**: Operated within the Proxmox hypervisor environment.
 - **Address Range**: 172.16.x.x/16.
-- **Wireless SSID**: `cyber`.
+- **Wireless SSID**: `sillynet`.
 - **Core Objective**: Serves as an experimental sandbox for students, enabling them to undertake projects without impacting other lab sections.
 - **Documentation Focus**: Detailed guidance on setting up a PXE server, Domain Controller, and OpenMediaVault server.
 - **Additional Info**: This network is the primary subject of the GitHub documentation, due to its complex setup and educational purpose.
