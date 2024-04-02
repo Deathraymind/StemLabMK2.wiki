@@ -84,7 +84,28 @@ write mem
   show interfaces brief
   ```
 
-### Cisco
+### Cisco Switch Configuration
+
+**Blue Ports (Configuring VLAN 10)**:
+
+```
+enable
+configure terminal
+vlan 10
+name Cyber
+exit
+```
+
+**Blue Ports C(onfiguring Untagged/Access Interface for VLAN 10)**:
+
+```
+enable
+configure terminal
+
+```
+
+**Red Port (Configuring Tagged/Trunk Interface)**:
+
 ```
 show ip interfaces brief
 
@@ -98,7 +119,6 @@ switchport trunk allowed vlan add 1
 switchport trunk allowed vlan add 10
 no shutdown
 ```
-
 Blahblah blah add ur stuff above josh follow the format above and follow the red blue port color coding
 
 
