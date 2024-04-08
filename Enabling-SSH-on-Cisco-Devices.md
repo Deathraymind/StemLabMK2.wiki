@@ -26,6 +26,8 @@ ip address 172.16.254.10 255.255.0.0
 no shut
 exit
 ip default-gateway 172.16.1.1
+exit
+wr mem
 ```
 
 ### **3. Configuring SSH on a Switch**
