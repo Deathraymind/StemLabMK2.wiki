@@ -64,6 +64,7 @@ Follow the prompts carefully:
 - DNS Address: Enter the IP address of your router or DNS server.
 - Use FOG Server for DHCP: Choose 'N'.
 - Internationalization Support: Choose 'N' unless you need it.
+- HTTPS support: Choose 'N'.
 - Confirm Installation: Verify the settings and confirm with 'Y'.
 
 ### MySQL Password (Optional)
