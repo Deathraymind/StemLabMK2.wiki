@@ -38,7 +38,7 @@ wr mem
 enable
 configure terminal
 enable secret 1234qwer!@#$QWER
-username administrator secret amongus
+username admin secret amongus
 access-list 1 permit 172.16.0.0 0.0.255.255
 ip domain name silly.net
 hostname CiscoCyberSW
