@@ -190,7 +190,7 @@ ip default-gateway 172.16.1.1
 exit
 wr mem
 ```
-**Configuring SSH***
+**Configuring SSH**
 
 ```
 enable
