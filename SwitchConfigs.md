@@ -135,5 +135,82 @@ Command rejected: an interface whose trunk encapsulation is "auto" can not be co
 ```
 then type in the command.
 
+### Cisco Switch WS-C3560X-24U-L Configuration
+
+**Blue Ports (Configuring VLAN 10)**:
+
+```
+enable
+configure terminal
+vlan 10
+name Cyber
+exit
+```
+**Red Ports (Multi-VLAN Ports for Switches and Routers)**:
+
+```
+enable
+configure terminal
+interface range g0/1 - 6
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan none
+switchport trunk allowed vlan add 1
+switchport trunk allowed vlan add 10
+exit
+exit
+wr mem
+```
+**Green Ports (Multi-VLAN Ports with POE for APs)**:
+
+```
+enable 
+configure terminal
+interface range g0/7 - 12
+power inline auto
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan none
+switchport trunk allowed vlan add 1
+switchport trunk allowed vlan add 10
+exit
+exit
+wr mem
+```
+**Configuring Management Interface**:
+
+```
+enable
+configure terminal
+interface vlan 10
+ip address 172.16.254.11 255.255.0.0
+no shut
+exit
+ip default-gateway 172.16.1.1
+exit
+wr mem
+```
+**Configuring SSH***
+
+```
+enable
+configure terminal
+enable secret 1234qwer!@#$QWER
+username admin secret amongus
+access-list 1 permit 172.16.0.0 0.0.255.255
+ip domain name silly.net
+hostname DistributionSW
+crypto key generate rsa
+2048
+ip ssh version 2
+line vty 0 15
+login local
+exec-timeout 5 0
+transport input ssh
+access-class 1 in
+exit
+exit
+wr mem
+```
 
 
