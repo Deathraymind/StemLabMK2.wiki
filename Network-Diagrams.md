@@ -1,6 +1,6 @@
 **Rack Switch Mapping**
 
-![RackSwitch drawio(3)](https://github.com/Deathraymind/StemLabMK2/assets/82260088/37da66e8-2cb6-4ab1-9be9-ec862aed85fe)
+![RackSwitch drawio(3)(2)](https://github.com/Deathraymind/StemLabMK2/assets/82260088/723ea52f-ad43-4868-aa8d-ef29d0b16219)
 
 
 ***
