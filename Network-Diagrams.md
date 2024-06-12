@@ -7,7 +7,7 @@
 
 ### **Rack Switch-2 Mapping**
 
-![RackSwitch-2 drawio](https://github.com/Deathraymind/StemLabMK2/assets/82260088/ae168e25-53c2-44dd-9cac-afa69e9dd9e9)
+![RackSwitch-2 drawio](https://github.com/Deathraymind/StemLabMK2/assets/82260088/cfeed48c-41e2-4cc4-ae10-7a2bc13d9c55)
 
 
 ### **Stemlab-Cyber Topology**
