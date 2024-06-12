@@ -12,6 +12,7 @@
 
 ### **Stemlab-Cyber Topology**
 
-![Stemlab-Cyber-Topology drawio(1)](https://github.com/Deathraymind/StemLabMK2/assets/82260088/9b0cd8a6-82f3-40a7-a0b5-6c963740e628)
+![Stemlab-Cyber-Topology drawio(1)](https://github.com/Deathraymind/StemLabMK2/assets/82260088/aa023219-1c8a-41ca-949e-dde2611a0d14)
+
 
 
